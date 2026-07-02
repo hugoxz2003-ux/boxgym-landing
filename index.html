@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BoxGym – La plataforma todo-en-uno para gimnasios, boxes de CrossFit y centros deportivos. Gestiona clientes, clases, reservas, pagos y profesores con tu APP gratuita personalizable." />
+  <meta name="keywords" content="software gimnasio, gestion crossfit, reservas online, app gimnasio gratuita, control de clientes, pagos gimnasio, plataforma deportiva, BoxGym" />
+  <meta name="author" content="BoxGym Platform" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://boxgym.cl" />
+  <meta property="og:title" content="BoxGym – Plataforma Deportiva del Futuro" />
+  <meta property="og:description" content="Gestiona tu gimnasio o box de CrossFit con la plataforma más completa del mercado. APP gratuita personalizable incluida." />
+  <meta property="og:image" content="images/hero_bg.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="BoxGym – Plataforma Deportiva del Futuro" />
+  <meta property="twitter:description" content="Gestiona tu gimnasio o box de CrossFit con la plataforma más completa del mercado." />
+
+  <title>BoxGym – Plataforma Deportiva del Futuro</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BoxGym Platform",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web, iOS, Android",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Plan Starter gratuito disponible"
+    },
+    "description": "Plataforma integral de gestión para gimnasios, boxes de CrossFit y centros deportivos a nivel mundial.",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "520"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ========== PARTICLES CANVAS ========== -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand" id="nav-logo">
+        <div class="brand-icon">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <span class="brand-text">BOX<span class="brand-accent">GYM</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#features" class="nav-link">Características</a></li>
+        <li><a href="#app-section" class="nav-link">APP Gratuita</a></li>
+        <li><a href="#how-it-works" class="nav-link">Cómo Funciona</a></li>
+        <li><a href="#pricing" class="nav-link">Planes</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonios</a></li>
+        <li><a href="#contact" class="btn-nav-cta" id="nav-cta-btn">Empezar Gratis</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#features" class="mobile-nav-link">Características</a></li>
+      <li><a href="#app-section" class="mobile-nav-link">APP Gratuita</a></li>
+      <li><a href="#how-it-works" class="mobile-nav-link">Cómo Funciona</a></li>
+      <li><a href="#pricing" class="mobile-nav-link">Planes</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link">Testimonios</a></li>
+      <li><a href="#contact" class="btn-mobile-cta mobile-nav-link">Empezar Gratis</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-globe"></i>
+        <span>Plataforma Global para Centros Deportivos</span>
+      </div>
+
+      <h1 class="hero-title">
+        El futuro de tu<br />
+        <span class="gradient-text">gimnasio</span> empieza<br />
+        <span class="gradient-text-2">hoy</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Gestiona clientes, clases, reservas, pagos y profesores desde una sola plataforma.
+        Con tu <strong>APP personalizable completamente gratis</strong> para tus atletas.
+        Diseñado para gimnasios, boxes de CrossFit, estudios y centros deportivos
+        <strong>a nivel mundial.</strong>
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">+2,000</span>
+          <span class="stat-label">Centros Activos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">+50K</span>
+          <span class="stat-label">Atletas Registrados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Países</span>
+        </div>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary-cta" id="hero-cta-primary">
+          <i class="fas fa-rocket"></i>
+          Comenzar Gratis
+        </a>
+        <a href="#app-section" class="btn-secondary-cta" id="hero-cta-secondary">
+          <i class="fas fa-play-circle"></i>
+          Ver la APP
+        </a>
+      </div>
+
+      <div class="hero-trust">
+        <span class="trust-text">Compatible con:</span>
+        <div class="trust-icons">
+          <span class="trust-badge"><i class="fas fa-dumbbell"></i> Gimnasios</span>
+          <span class="trust-badge"><i class="fas fa-fire-alt"></i> CrossFit</span>
+          <span class="trust-badge"><i class="fas fa-running"></i> Running</span>
+          <span class="trust-badge"><i class="fas fa-swimmer"></i> Natación</span>
+          <span class="trust-badge"><i class="fas fa-fist-raised"></i> Artes Marciales</span>
+          <span class="trust-badge"><i class="fas fa-heart"></i> Yoga</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="images/hero_bg.png" alt="BoxGym Platform" class="hero-img" />
+        <div class="hero-img-glow"></div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ========== PROBLEM / VALUE SECTION ========== -->
+  <section class="value-section" id="value">
+    <div class="container">
+      <div class="value-grid">
+        <div class="value-card" data-aos="fade-up">
+          <div class="value-icon">
+            <i class="fas fa-times-circle"></i>
+          </div>
+          <h3>El problema de hoy</h3>
+          <p>Planillas de Excel, WhatsApp para reservas, cobros manuales y sin control real de tu negocio. Tu tiempo vale demasiado para eso.</p>
+        </div>
+        <div class="value-arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+        <div class="value-card value-card-highlight" data-aos="fade-up" data-aos-delay="150">
+          <div class="value-icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h3>La solución BoxGym</h3>
+          <p>Una plataforma centralizada con todo lo que necesitas: clientes, clases, reservas, pagos y reportes, más una APP para tus atletas.</p>
+        </div>
+        <div class="value-arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+        <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="value-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>El resultado</h3>
+          <p>Ahorra hasta 10 horas semanales, aumenta retención de clientes en un 40% y toma decisiones con datos reales de tu negocio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES SECTION ========== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">FUNCIONALIDADES</div>
+        <h2 class="section-title">Todo lo que necesita<br /><span class="gradient-text">tu centro deportivo</span></h2>
+        <p class="section-subtitle">Una plataforma completa diseñada específicamente para la industria del fitness y el deporte</p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card feature-card-lg" data-feature="clients">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Gestión de Clientes</h3>
+            <p>Base de datos completa de tus atletas. Historial de asistencias, membresías activas, estado de pagos, notas del entrenador y métricas de progreso en un solo lugar.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> Perfiles completos con historial</li>
+              <li><i class="fas fa-check"></i> Alertas de vencimiento automáticas</li>
+              <li><i class="fas fa-check"></i> Seguimiento de asistencia</li>
+              <li><i class="fas fa-check"></i> Comunicación integrada</li>
+            </ul>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card" data-feature="classes">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <i class="fas fa-calendar-check"></i>
+            </div>
+            <h3>Clases y Reservas</h3>
+            <p>Agenda dinámica con control de aforo, lista de espera y reservas automáticas desde la APP o web.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> Control de aforo en tiempo real</li>
+              <li><i class="fas fa-check"></i> Lista de espera inteligente</li>
+              <li><i class="fas fa-check"></i> Notificaciones automáticas</li>
+            </ul>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card" data-feature="payments">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <i class="fas fa-credit-card"></i>
+            </div>
+            <h3>Pagos Online</h3>
+            <p>Acepta pagos con tarjeta, transferencia y efectivo. Genera cobros automáticos y lleva el control financiero de tu caja.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> Múltiples métodos de pago</li>
+              <li><i class="fas fa-check"></i> Cobros recurrentes automáticos</li>
+              <li><i class="fas fa-check"></i> Historial de transacciones</li>
+            </ul>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card" data-feature="teachers">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <i class="fas fa-chalkboard-teacher"></i>
+            </div>
+            <h3>Portal de Profesores</h3>
+            <p>Acceso diferenciado para cada entrenador. Gestión de sus clases, toma de asistencia y comunicación con atletas.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> Panel propio por entrenador</li>
+              <li><i class="fas fa-check"></i> Control de asistencia</li>
+              <li><i class="fas fa-check"></i> Asignación de clases</li>
+            </ul>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card" data-feature="reports">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <i class="fas fa-chart-bar"></i>
+            </div>
+            <h3>Informes Comerciales</h3>
+            <p>Dashboards en tiempo real con métricas de ingresos, retención, asistencia y rendimiento de tu negocio.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> KPIs en tiempo real</li>
+              <li><i class="fas fa-check"></i> Reportes exportables (PDF/Excel)</li>
+              <li><i class="fas fa-check"></i> Análisis de retención</li>
+            </ul>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+        <div class="feature-card feature-card-highlight-special" data-feature="wod">
+          <div class="feature-card-inner">
+            <div class="feature-icon-wrap">
+              <i class="fas fa-fire-alt"></i>
+            </div>
+            <h3>WODs & Programación</h3>
+            <p>Publica el workout del día (WOD), planifica programas de entrenamiento y registra los resultados de tus atletas.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> WOD diario publicable</li>
+              <li><i class="fas fa-check"></i> Registro de benchmarks</li>
+              <li><i class="fas fa-check"></i> Programación mensual</li>
+            </ul>
+          </div>
+          <div class="feature-card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== APP SECTION ========== -->
+  <section class="app-section" id="app-section">
+    <div class="app-bg-glow"></div>
+    <div class="container">
+      <div class="app-grid">
+
+        <div class="app-content">
+          <div class="section-badge">FACTOR DIFERENCIADOR</div>
+          <h2 class="section-title">
+            Tu propia APP<br />
+            <span class="gradient-text">100% Gratuita</span><br />
+            y Personalizable
+          </h2>
+          <p class="app-description">
+            Cada gimnasio o box obtiene su propia APP con su nombre, colores y logo.
+            Tus atletas la descargan y pueden reservar clases, ver su historial y recibir notificaciones,
+            todo con tu identidad de marca.
+          </p>
+
+          <div class="app-features">
+            <div class="app-feature-item">
+              <div class="app-feature-icon"><i class="fas fa-palette"></i></div>
+              <div>
+                <h4>Personalización Total</h4>
+                <p>Logo, colores y nombre de tu centro. Tu marca, no la nuestra.</p>
+              </div>
+            </div>
+            <div class="app-feature-item">
+              <div class="app-feature-icon"><i class="fas fa-mobile-alt"></i></div>
+              <div>
+                <h4>iOS y Android</h4>
+                <p>Disponible para todos los dispositivos. Sin costo extra.</p>
+              </div>
+            </div>
+            <div class="app-feature-item">
+              <div class="app-feature-icon"><i class="fas fa-bell"></i></div>
+              <div>
+                <h4>Notificaciones Push</h4>
+                <p>Recuerda a tus atletas sus clases, pagos y WODs del día.</p>
+              </div>
+            </div>
+            <div class="app-feature-item">
+              <div class="app-feature-icon"><i class="fas fa-calendar-alt"></i></div>
+              <div>
+                <h4>Reserva con un Toque</h4>
+                <p>Tus clientes reservan y cancelan clases en segundos.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="app-store-btns">
+            <a href="#contact" class="btn-store" id="app-store-btn">
+              <i class="fab fa-apple"></i>
+              <div>
+                <span class="btn-store-sub">Disponible en</span>
+                <span class="btn-store-main">App Store</span>
+              </div>
+            </a>
+            <a href="#contact" class="btn-store" id="play-store-btn">
+              <i class="fab fa-google-play"></i>
+              <div>
+                <span class="btn-store-sub">Disponible en</span>
+                <span class="btn-store-main">Google Play</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="app-visual">
+          <div class="app-phone-wrap">
+            <div class="app-phone-glow"></div>
+            <img src="images/app_mockup.png" alt="BoxGym App Móvil" class="app-phone-img" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="how-section" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">PROCESO</div>
+        <h2 class="section-title">Actívate en<br /><span class="gradient-text">menos de 24 horas</span></h2>
+        <p class="section-subtitle">Sin instalaciones, sin necesidad de conocimientos técnicos. Solo regístrate y empieza.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card" data-step="1">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="fas fa-user-plus"></i></div>
+          <h3>Crea tu cuenta</h3>
+          <p>Regístrate con tus datos básicos y el nombre de tu centro. Sin tarjeta de crédito requerida para el plan gratuito.</p>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="step-card" data-step="2">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="fas fa-sliders-h"></i></div>
+          <h3>Configura tu espacio</h3>
+          <p>Sube tu logo, elige tus colores, crea tus clases y agrega a tus entrenadores. Tu plataforma, a tu imagen.</p>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="step-card" data-step="3">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="fas fa-user-friends"></i></div>
+          <h3>Invita a tus atletas</h3>
+          <p>Comparte el enlace de registro con tus clientes. Ellos se registran, descargan la APP y empiezan a reservar.</p>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="step-card" data-step="4">
+          <div class="step-number">04</div>
+          <div class="step-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Gestiona y crece</h3>
+          <p>Controla todo desde tu panel: pagos, asistencia, reportes y comunicación. Toma decisiones con datos reales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING SECTION ========== -->
+  <section class="pricing-section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">PLANES</div>
+        <h2 class="section-title">Elige el plan que<br /><span class="gradient-text">impulsa tu negocio</span></h2>
+        <p class="section-subtitle">Sin contratos. Cancela cuando quieras. Empieza gratis, escala cuando estés listo.</p>
+      </div>
+
+      <div class="pricing-toggle-wrap">
+        <span class="toggle-label">Mensual</span>
+        <label class="toggle-switch" for="billing-toggle">
+          <input type="checkbox" id="billing-toggle" />
+          <span class="toggle-slider"></span>
+        </label>
+        <span class="toggle-label">Anual <span class="discount-badge">-20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Starter -->
+        <div class="pricing-card" id="plan-starter">
+          <div class="pricing-card-inner">
+            <div class="plan-badge">Starter</div>
+            <div class="plan-price">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="0" data-annual="0">0</span>
+              <span class="price-period">/mes</span>
+            </div>
+            <p class="plan-tagline">Perfecto para empezar</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Hasta 30 clientes</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> APP personalizable incluida</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Reserva de clases online</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Control de asistencia</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> 2 entrenadores</li>
+              <li class="feature-no"><i class="fas fa-times-circle"></i> Pagos online</li>
+              <li class="feature-no"><i class="fas fa-times-circle"></i> Reportes avanzados</li>
+              <li class="feature-no"><i class="fas fa-times-circle"></i> Múltiples sedes</li>
+            </ul>
+            <a href="#contact" class="btn-plan btn-plan-outline" id="btn-plan-starter">Comenzar Gratis</a>
+          </div>
+        </div>
+
+        <!-- Pro (Destacado) -->
+        <div class="pricing-card pricing-card-featured" id="plan-pro">
+          <div class="pricing-card-badge">MÁS POPULAR</div>
+          <div class="pricing-card-inner">
+            <div class="plan-badge">Pro</div>
+            <div class="plan-price">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="49" data-annual="39">49</span>
+              <span class="price-period">/mes USD</span>
+            </div>
+            <p class="plan-tagline">Para centros en crecimiento</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Hasta 500 clientes</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> APP personalizable incluida</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Reservas ilimitadas</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Pagos online integrados</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Entrenadores ilimitados</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> WODs y programación</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Reportes avanzados</li>
+              <li class="feature-no"><i class="fas fa-times-circle"></i> Múltiples sedes</li>
+            </ul>
+            <a href="#contact" class="btn-plan btn-plan-primary" id="btn-plan-pro">Comenzar Prueba Gratis</a>
+          </div>
+          <div class="pricing-card-glow"></div>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="pricing-card" id="plan-enterprise">
+          <div class="pricing-card-inner">
+            <div class="plan-badge">Enterprise</div>
+            <div class="plan-price">
+              <span class="price-currency">$</span>
+              <span class="price-amount" data-monthly="99" data-annual="79">99</span>
+              <span class="price-period">/mes USD</span>
+            </div>
+            <p class="plan-tagline">Para cadenas y franquicias</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Clientes ilimitados</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> APP personalizable incluida</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Múltiples sedes</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Pagos online integrados</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Entrenadores ilimitados</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> WODs y programación</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> Reportes avanzados + BI</li>
+              <li class="feature-yes"><i class="fas fa-check-circle"></i> API + Integraciones custom</li>
+            </ul>
+            <a href="#contact" class="btn-plan btn-plan-outline" id="btn-plan-enterprise">Contactar Ventas</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pricing-note">
+        <i class="fas fa-shield-alt"></i>
+        <span>30 días de prueba gratuita en planes Pro y Enterprise. Sin tarjeta de crédito requerida.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">TESTIMONIOS</div>
+        <h2 class="section-title">Lo que dicen<br /><span class="gradient-text">nuestros clientes</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Pasamos de manejar todo en WhatsApp y planillas a tener control total en una semana. La APP es un diferenciador brutal con nuestros competidores."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">CR</div>
+            <div>
+              <h4>Carlos Rodríguez</h4>
+              <span>CrossFit Los Andes – Chile</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card testimonial-featured">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Aumentamos nuestra retención de atletas en un 35% gracias a las notificaciones automáticas y la APP. Los cobros manuales son historia. Recomiendo 100%."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AM</div>
+            <div>
+              <h4>Ana Martínez</h4>
+              <span>FitBox Studio – México</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Tenemos 3 sedes y BoxGym nos permite verlas todas en un solo panel. Los reportes comerciales nos ayudaron a tomar decisiones que duplicaron ingresos."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JL</div>
+            <div>
+              <h4>Jorge López</h4>
+              <span>PowerGym Chain – Argentina</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ SECTION ========== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">PREGUNTAS FRECUENTES</div>
+        <h2 class="section-title">Resolvemos tus<br /><span class="gradient-text">dudas</span></h2>
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question" id="faq-btn-1" aria-expanded="false">
+            <span>¿La APP realmente es gratuita para todos los planes?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer" id="faq-ans-1">
+            <p>Sí. Todos los planes incluyen la APP móvil personalizada con tu logo y colores, sin costo adicional. Tu APP, tu marca, disponible en iOS y Android.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" id="faq-btn-2" aria-expanded="false">
+            <span>¿Necesito saber programación o tener conocimientos técnicos?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer" id="faq-ans-2">
+            <p>Para nada. BoxGym está diseñado para que cualquier dueño de gimnasio pueda configurarlo sin necesidad de conocimientos técnicos. La interfaz es intuitiva y contamos con soporte en español 24/7.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" id="faq-btn-3" aria-expanded="false">
+            <span>¿Puedo migrar mis clientes existentes desde Excel u otro sistema?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer" id="faq-ans-3">
+            <p>Sí. Ofrecemos importación masiva de clientes desde archivos CSV/Excel. Nuestro equipo de onboarding te acompaña en el proceso de migración sin costo adicional.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" id="faq-btn-4" aria-expanded="false">
+            <span>¿Funciona para tipos de negocio fuera del CrossFit?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer" id="faq-ans-4">
+            <p>Absolutamente. BoxGym está diseñado para cualquier centro deportivo: gimnasios tradicionales, pilates, yoga, natación, artes marciales, running clubs, centros de estética fitness y más.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" id="faq-btn-5" aria-expanded="false">
+            <span>¿Qué métodos de pago acepta la plataforma?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer" id="faq-ans-5">
+            <p>Integramos con las principales pasarelas de pago: Stripe, Mercado Pago, Flow, WebPay y PayPal. También puedes registrar pagos en efectivo y transferencias bancarias.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA FINAL / CONTACT ========== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-bg-glow"></div>
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <div class="section-badge">CONTÁCTANOS</div>
+          <h2 class="section-title">
+            ¿Listo para llevar tu<br />
+            <span class="gradient-text">gimnasio al siguiente nivel?</span>
+          </h2>
+          <p class="contact-description">
+            Agenda una demo personalizada o activa tu prueba gratuita de 30 días hoy mismo.
+            Nuestro equipo en español te guiará en cada paso.
+          </p>
+
+          <div class="contact-perks">
+            <div class="perk-item">
+              <i class="fas fa-check-circle"></i>
+              <span>30 días de prueba completamente gratis</span>
+            </div>
+            <div class="perk-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Sin tarjeta de crédito requerida</span>
+            </div>
+            <div class="perk-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Onboarding guiado en español</span>
+            </div>
+            <div class="perk-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Soporte 24/7 por chat y WhatsApp</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/56999999999?text=Hola%2C%20quiero%20saber%20más%20sobre%20BoxGym" target="_blank" class="btn-whatsapp" id="whatsapp-contact-btn">
+            <i class="fab fa-whatsapp"></i>
+            Hablar por WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Solicita tu Demo Gratuita</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Juan Pérez" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" name="email" placeholder="juan@migym.com" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="telefono">Teléfono / WhatsApp</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+56 9 1234 5678" />
+              </div>
+              <div class="form-group">
+                <label for="tipo-negocio">Tipo de Centro</label>
+                <select id="tipo-negocio" name="tipo_negocio">
+                  <option value="">Selecciona...</option>
+                  <option>Gimnasio Tradicional</option>
+                  <option>Box de CrossFit</option>
+                  <option>Studio de Pilates / Yoga</option>
+                  <option>Centro de Artes Marciales</option>
+                  <option>Natación / Acuático</option>
+                  <option>Otro Centro Deportivo</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="clientes">¿Cuántos clientes activos tienes?</label>
+              <select id="clientes" name="clientes">
+                <option value="">Selecciona...</option>
+                <option>Menos de 30</option>
+                <option>30 – 100</option>
+                <option>100 – 300</option>
+                <option>300 – 500</option>
+                <option>Más de 500</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje (opcional)</label>
+              <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cuéntanos sobre tu centro deportivo..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-form-submit" id="form-submit-btn">
+              <i class="fas fa-rocket"></i>
+              Solicitar Demo Gratuita
+            </button>
+
+            <p class="form-disclaimer">
+              <i class="fas fa-lock"></i>
+              Tus datos están seguros. Sin spam. Respondemos en menos de 2 horas.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#hero" class="nav-brand footer-nav-brand">
+            <div class="brand-icon brand-icon-sm">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <span class="brand-text">BOX<span class="brand-accent">GYM</span></span>
+          </a>
+          <p>La plataforma deportiva del futuro. Gestiona tu gimnasio o box de CrossFit con tecnología de punta y una APP gratuita personalizable para tus atletas.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Producto</h4>
+          <ul>
+            <li><a href="#features">Características</a></li>
+            <li><a href="#app-section">APP Móvil</a></li>
+            <li><a href="#pricing">Planes y Precios</a></li>
+            <li><a href="#how-it-works">Cómo Funciona</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+            <li><a href="#contact">Contacto</a></li>
+            <li><a href="#">Centro de Ayuda</a></li>
+            <li><a href="#">Estado del Sistema</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:hola@boxgym.app"><i class="fas fa-envelope"></i> hola@boxgym.app</a></li>
+            <li><a href="https://wa.me/56999999999" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+            <li><a href="#"><i class="fas fa-globe"></i> Cobertura Mundial</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 BoxGym Platform. Todos los derechos reservados.</p>
+        <div class="footer-legal">
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Términos de Uso</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== WHATSAPP FLOAT ========== -->
+  <a href="https://wa.me/56999999999?text=Hola%2C%20me%20interesa%20BoxGym%20para%20mi%20centro%20deportivo" target="_blank" class="whatsapp-fab" id="whatsapp-fab" aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">¡Escríbenos!</span>
+  </a>
+
+  <!-- Script -->
+  <script src="main.js"></script>
+</body>
+</html>
