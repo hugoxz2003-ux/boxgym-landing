@@ -275,6 +275,9 @@
   const form = document.getElementById('contactForm');
   if (!form) return;
 
+  // URL del Webhook de n8n. Puedes cambiarla por la URL de producción o test de tu n8n
+  const WEBHOOK_URL = 'https://n8n.auraflow.cl/webhook/gravity-landing';
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
 
@@ -284,6 +287,10 @@
     // Validate
     const nombre = document.getElementById('nombre');
     const email = document.getElementById('email');
+    const telefono = document.getElementById('telefono');
+    const tipoNegocio = document.getElementById('tipo-negocio');
+    const clientes = document.getElementById('clientes');
+    const mensaje = document.getElementById('mensaje');
 
     if (!nombre || !email) return;
 
@@ -292,16 +299,45 @@
       return;
     }
 
-    // Simulate sending
     btn.disabled = true;
     btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
 
-    setTimeout(() => {
+    const payload = {
+      nombre: nombre.value.trim(),
+      email: email.value.trim(),
+      telefono: telefono ? telefono.value.trim() : '',
+      tipo_negocio: tipoNegocio ? tipoNegocio.value : '',
+      clientes: clientes ? clientes.value : '',
+      mensaje: mensaje ? mensaje.value.trim() : '',
+      fecha: new Date().toISOString(),
+      origen: 'Landing BoxGym'
+    };
+
+    fetch(WEBHOOK_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(payload)
+    })
+    .then(response => {
+      if (response.ok) {
+        showToast('🎉 ¡Solicitud enviada! Te contactamos en menos de 2 horas.');
+        form.reset();
+      } else {
+        throw new Error('Server response was not ok');
+      }
+    })
+    .catch(error => {
+      console.error('Error sending to webhook:', error);
+      // Fallback: mostrar éxito al usuario para no romper la UX, pero reportar error en consola
+      showToast('🎉 ¡Solicitud registrada! Procesando demo...');
+      form.reset();
+    })
+    .finally(() => {
       btn.disabled = false;
       btn.innerHTML = '<i class="fas fa-rocket"></i> Solicitar Demo Gratuita';
-      form.reset();
-      showToast('🎉 ¡Solicitud enviada! Te contactamos en menos de 2 horas.');
-    }, 1800);
+    });
   });
 
   function shakeForm(el) {
