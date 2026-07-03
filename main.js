@@ -276,7 +276,7 @@
   if (!form) return;
 
   // URL del Webhook de n8n. Puedes cambiarla por la URL de producción o test de tu n8n
-  const WEBHOOK_URL = 'https://n8n.auraflow.cl/webhook/gravity-landing';
+  const WEBHOOK_URL = 'https://n8n.auraflow.cl/webhook/6539874a-c7e6-4e03-a964-0a5de374fdf5';
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
